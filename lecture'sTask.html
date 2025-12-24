@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <script>
+            var check=0;
+            console.log("Prime numbers less than 15: \n");
+            for(var i=2; i<=15; i++)
+            {
+                for(var j=2; j<i; j++)
+                {
+                    if(i%j!=0)
+                        continue;
+                    else
+                    {
+                        check++;
+                        break;
+                    }
+                }
+                if(!check)
+                console.log(`${i}  `)
+                check=0;
+            }
+            //prime numbers 1
+
+            var fact=1;
+            var n=prompt("enter a number to find it's factorial");
+            function factorial(n)
+            {
+                if(n==1)
+                    return fact;
+                else
+                    fact*=n;
+                    return factorial(--n);
+            }
+            console.log("the factorial of "+n+": "+factorial(n));
+            //factorial  2
+
+            n=prompt("enter a number to check if positive or not");
+            if(n>0)
+                console.log("positive!");
+            else if(n<0)
+                console.log("negative!");
+            else
+                console.log("zero!");
+
+            //positive.negative 3
+
+            n=prompt("enter a number to check if even or odd");
+            if(n%2==0)
+                console.log("even!");
+            else
+                console.log("odd!");
+
+            //even or odd 4
+
+            var num1, num2;
+            num1=prompt("enter a number to find HCF");
+            num2=prompt("enter the other number");
+            for(var i=Math.min(num1, num2); i>=1; i--)
+            {
+                if(num1%i==0 && num2%i==0)
+                {
+                    console.log("HCF: "+i);
+                    break;
+                }
+            }
+            //HCF or GCD 5
+
+            n=prompt("enter a number to find its square root");
+            function sRoot(n)
+            {
+                for(var i=1; i<=n; i++)
+                {
+                    if(i==n/i)
+                {
+                    console.log(`the square root of ${n} is ${i}`);
+                    return;
+                }
+                }
+            }
+            sRoot(n);
+            //square root 6
+
+            var a=prompt("enter the coefficient of X^2");
+            var b=prompt("enter the coefficient of X");
+            var c=prompt("enter the free diagonal");
+            var determiner=b*b-4*a*c;
+            if(determiner>0)
+            {
+                console.log("the equation has two roots\nthe first: "+((-b+Math.sqrt(determiner))/(2*a)));
+                console.log("the second: "+((-b-Math.sqrt(determiner))/(2*a)));
+            }
+            else if(determiner==0)
+            {
+                console.log("the equation has one root"+((-b+Math.sqrt(determiner))/(2*a)));
+            }
+            else
+            {
+                console.log("the equation has no real roots!");
+            }
+            //quadratic equation 7
+            
+        </script>
+    </body>
+</html>

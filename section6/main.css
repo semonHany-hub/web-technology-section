@@ -1,0 +1,30 @@
+p{
+    color:blue;
+    font-size: 30px;
+}
+h3{
+    color: rgb(212, 255, 0);
+    font-size: 20px;
+}
+#second{
+    color:chartreuse;
+}
+div .third{
+    color:aqua;
+}
+div{
+    background-color:rgb(53, 155, 121);
+    padding: 5px 20px;
+    margin-top: -20px;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+}
+body{
+    background-color: brown;
+    background-image:url("../photos/avatar.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: 50% 50%;
+}

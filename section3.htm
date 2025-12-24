@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <table border="1">
+            <tr>
+                <td>Name</td>
+                <td>address</td>
+                <td>phone</td>
+                <td>email</td>
+            </tr>
+            <tr>
+                <td>John Doe</td>
+                <td rowspan="2">123 Main St</td>
+                <td>01284655353</td>
+                <td>john.doe@example.com</td>
+            </tr>
+            <tr>
+                <td>Jane Smith</td>
+
+                <td colspan="2" align="center">
+                    <table border="1"> <!-- nested table -->
+                        <tr>
+                            <td>01284655354</td>
+                            <td>janesmith@example.com</td>
+                        </tr>
+                        <tr>
+                            <td>01284655355</td>
+                            <td>janesmith2@example.com</td>
+                        </tr>
+                    </table>
+                </td>
+
+            </tr>
+        </table>
+
+        <br><br>
+
+        <form action="URL of the back-end database" method="get">
+            <div>
+                <label for="f-name">firstName:</label>
+                <input type="text" id="f-name" name="f-name" required>
+            </div>
+            <br>
+            <div>
+                <label for="l-name">lastName:</label>
+                <input type="text" id="l-name" name="l-name" required>
+            </div>
+            <br>
+            <div>
+                <label for="email">email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <br>
+            <div>
+                <label for="password">password:</label>
+                <input type="password" id="password" name="password" minlength="10" required>
+            </div>
+            <br>
+            <div>
+                <label for="date">date:</label>
+                <input type="date" id="date" name="date">
+            </div>
+            <br>
+            <div>
+                <label for="file">file:</label>
+                <input type="file" id="file" name="file">
+            </div>
+            <br>
+            <div>
+                <input type="submit" value="send">
+            </div>
+        </form>
+        <div>
+            <div>
+                <input type="radio" name="gender" value="female">
+                <label>female</label>
+            </div>
+            <div>
+                <input type="radio" name="gender" value="male">
+                <label>male</label>
+            </div>
+        </div>
+        <br>
+        <div>
+            <div>
+                <input type="checkbox" name="fav-fruits" value="banana">
+                <label>banana</label>
+            </div>
+            <div>
+                <input type="checkbox" name="fav-fruits" value="apple">
+                <label>apple</label>
+            </div>
+            <div>
+                <input type="checkbox" name="fav-fruits" value="watermelon">
+                <label>watermelon</label>
+            </div>
+        </div>
+        <!--the inputs type radio with the samr namr dealt with as a variable name while in checkbox dealt as array of elements-->
+    </body>
+</html>

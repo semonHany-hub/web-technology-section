@@ -1,0 +1,21 @@
+body{
+    width:100%;
+    background-image:url("../photos/forest.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-image: linear-gradient(180deg, red, transparent);*/
+    
+} 
+p{
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    font:oblique small-caps bold 20px arial;
+    letter-spacing: 2px;
+    word-spacing: 3px;
+    line-height: 5px;
+    border: 2px dotted #ccc;
+    width:fit-content;
+    padding:10px 5px;
+    margin:20px auto;
+}
